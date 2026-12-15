@@ -4,11 +4,14 @@ Flood and heat risk app for the barangays of Binalonan, Pangasinan: a risk
 overview, a satellite risk map, hazard alerts, resident reports, and messaging
 between residents and the MDRRMO. Everyone signs in (email and password).
 
+This repository is the Android app. Tanaw also has a web version, built
+separately and not deployed yet.
+
 ## Stack
 
 - Flutter, Material 3 styled toward M3 Expressive (`material_new_shapes` for the shapes)
 - Riverpod (code-generated providers) + go_router
-- Firebase Auth + Cloud Firestore (project `tanaw-36b20`), Android only for now
+- Firebase Auth + Cloud Firestore (project `tanaw-36b20`), configured for Android in this repository
 
 ## Run
 
